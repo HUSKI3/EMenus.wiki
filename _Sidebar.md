@@ -1,5 +1,5 @@
 # Main Wiki
-* Getting Started with EMenus!
+* [Getting Started](https://github.com/HUSKI3/EMenus/wiki/Getting-Started)
 * [Creating menus](https://github.com/HUSKI3/EMenus/wiki/Creating-a-menu)
 * Encryption
 
